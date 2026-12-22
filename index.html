@@ -611,6 +611,11 @@ html:after {
 
     </div>
 
+    <div class="lightbox-overlay" id="lightboxOverlay" onclick="closeLightbox()">
+        <button class="lightbox-close" onclick="closeLightbox()"><i class="fa-solid fa-xmark"></i></button>
+        <img src="" alt="Enlarged Photo" class="lightbox-img" id="lightboxImg" onclick="event.stopPropagation()">
+    </div>
+
     <script>
         const overlay = document.getElementById('pageOverlay');
         const sidebarLinks = document.querySelectorAll('.sidebar a');
